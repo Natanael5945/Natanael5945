@@ -2,7 +2,7 @@
 ## Hola, soy Natanael 👋
 
 ### Habilidades Activas
-[![My Skills](https://skillicons.dev/icons?i=html,css,github,vscode)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,github,vscode)](https://skillicons.dev)
 
 <p align="center">
   <img src="Ciudad Pixel.gif" width="100%" />
